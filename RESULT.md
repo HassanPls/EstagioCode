@@ -4,9 +4,9 @@ Este documento é gerado e atualizado de forma automatizada pelo pipeline de int
 
 ---
 
-**Última Atualização:** 01/12/2026 20:47:36 (Horário Local)
+**Última Atualização:** 03/12/2026 01:58:14 (Horário Local)
 
-**Total de vagas encontradas:** 28
+**Total de vagas encontradas:** 30
 
 ---
 
@@ -32,6 +32,12 @@ Este documento é gerado e atualizado de forma automatizada pelo pipeline de int
 * **Cargo:** Estágio em Aprendizado de Máquina
   * Local: Parque dos Resedás, Campinas, Brazil
   * Link: [Inscrição Direta](https://sec.wd3.myworkdayjobs.com/pt-BR/Samsung_Careers/job/Parque-dos-Reseds-Campinas-Brazil/Estgio-em-Aprendizado-de-Mquina_R121695)
+* **Cargo:** Estágio em Gestão de Amostras e Inventário
+  * Local: Parque dos Resedás, Campinas, Brazil
+  * Link: [Inscrição Direta](https://sec.wd3.myworkdayjobs.com/pt-BR/Samsung_Careers/job/Parque-dos-Reseds-Campinas-Brazil/Estgio-em-Gesto-de-Amostras-e-Inventrio_R122623)
+* **Cargo:** Estágio em Inteligência de Mercado e Gestão de Projetos de P&D
+  * Local: Parque dos Resedás, Campinas, Brazil
+  * Link: [Inscrição Direta](https://sec.wd3.myworkdayjobs.com/pt-BR/Samsung_Careers/job/Parque-dos-Reseds-Campinas-Brazil/Estgio-em-Inteligncia-de-Mercado-e-Gesto-de-Projetos-de-P-D_R122624)
 * **Cargo:** Accounting Intern
   * Local: 200 Connell Drive, Berkeley Heights, NJ, USA
   * Link: [Inscrição Direta](https://sec.wd3.myworkdayjobs.com/pt-BR/Samsung_Careers/job/200-Connell-Drive-Berkeley-Heights-NJ-USA/Accounting-Intern_R121945)
