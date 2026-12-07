@@ -1,87 +1,17 @@
 {
-  "ultima_atualizacao": "03/12/2026 01:58:14",
-  "total_vagas": 30,
+  "ultima_atualizacao": "07/12/2026 13:02:54",
+  "total_vagas": 6,
   "empresas": {
     "Samsung": [
       {
-        "titulo": "Estágio Administrativo - Compras",
-        "local": "Parque dos Resedás, Campinas, Brazil",
-        "link": "https://sec.wd3.myworkdayjobs.com/pt-BR/Samsung_Careers/job/Parque-dos-Reseds-Campinas-Brazil/Estgio-Administrativo---Compras_R121767"
+        "titulo": "2027 Summer Internship",
+        "local": "1530 FM 973 Taylor, TX, USA",
+        "link": "https://sec.wd3.myworkdayjobs.com/pt-BR/Samsung_Careers/job/1530-FM-973-Taylor-TX-USA/XMLNAME-2027-Summer-Internship_R119158"
       },
       {
-        "titulo": "Estágio em Segurança Avançada",
-        "local": "Parque dos Resedás, Campinas, Brazil",
-        "link": "https://sec.wd3.myworkdayjobs.com/pt-BR/Samsung_Careers/job/Parque-dos-Reseds-Campinas-Brazil/Estgio-em-Segurana-Avanada_R122102"
-      },
-      {
-        "titulo": "Estágio em Propriedade Intelectual",
-        "local": "Parque dos Resedás, Campinas, Brazil",
-        "link": "https://sec.wd3.myworkdayjobs.com/pt-BR/Samsung_Careers/job/Parque-dos-Reseds-Campinas-Brazil/Estgio-em-Propriedade-Intelectual_R121910"
-      },
-      {
-        "titulo": "Estágio em Desenvolvimento de Software",
-        "local": "Parque dos Resedás, Campinas, Brazil",
-        "link": "https://sec.wd3.myworkdayjobs.com/pt-BR/Samsung_Careers/job/Parque-dos-Reseds-Campinas-Brazil/Estgio-em-Desenvolvimento-de-Software_R122152"
-      },
-      {
-        "titulo": "Estágio em Engenharia de Dados",
-        "local": "Parque dos Resedás, Campinas, Brazil",
-        "link": "https://sec.wd3.myworkdayjobs.com/pt-BR/Samsung_Careers/job/Parque-dos-Reseds-Campinas-Brazil/Estgio-em-Engenharia-de-Dados_R122106"
-      },
-      {
-        "titulo": "Estágio em Engenharia de Software",
-        "local": "Parque dos Resedás, Campinas, Brazil",
-        "link": "https://sec.wd3.myworkdayjobs.com/pt-BR/Samsung_Careers/job/Parque-dos-Reseds-Campinas-Brazil/Estgio-em-Engenharia-de-Software_R122271"
-      },
-      {
-        "titulo": "Estágio em Aprendizado de Máquina",
-        "local": "Parque dos Resedás, Campinas, Brazil",
-        "link": "https://sec.wd3.myworkdayjobs.com/pt-BR/Samsung_Careers/job/Parque-dos-Reseds-Campinas-Brazil/Estgio-em-Aprendizado-de-Mquina_R121695"
-      },
-      {
-        "titulo": "Estágio em Gestão de Amostras e Inventário",
-        "local": "Parque dos Resedás, Campinas, Brazil",
-        "link": "https://sec.wd3.myworkdayjobs.com/pt-BR/Samsung_Careers/job/Parque-dos-Reseds-Campinas-Brazil/Estgio-em-Gesto-de-Amostras-e-Inventrio_R122623"
-      },
-      {
-        "titulo": "Estágio em Inteligência de Mercado e Gestão de Projetos de P&D",
-        "local": "Parque dos Resedás, Campinas, Brazil",
-        "link": "https://sec.wd3.myworkdayjobs.com/pt-BR/Samsung_Careers/job/Parque-dos-Reseds-Campinas-Brazil/Estgio-em-Inteligncia-de-Mercado-e-Gesto-de-Projetos-de-P-D_R122624"
-      },
-      {
-        "titulo": "Accounting Intern",
-        "local": "200 Connell Drive, Berkeley Heights, NJ, USA",
-        "link": "https://sec.wd3.myworkdayjobs.com/pt-BR/Samsung_Careers/job/200-Connell-Drive-Berkeley-Heights-NJ-USA/Accounting-Intern_R121945"
-      },
-      {
-        "titulo": "Data Engineer Intern",
-        "local": "6555 Excellence Way, Plano, TX, USA",
-        "link": "https://sec.wd3.myworkdayjobs.com/pt-BR/Samsung_Careers/job/6555-Excellence-Way-Plano-TX-USA/Data-Engineer-Intern_R122374"
-      },
-      {
-        "titulo": "Business Strategy & Intelligence Intern",
-        "local": "6625 Excellence Way, Plano, TX, USA",
-        "link": "https://sec.wd3.myworkdayjobs.com/pt-BR/Samsung_Careers/job/6625-Excellence-Way-Plano-TX-USA/Business-Strategy---Intelligence-Intern_R121962"
-      },
-      {
-        "titulo": "RAN System Performance Intern",
-        "local": "6555 Excellence Way, Plano, TX, USA",
-        "link": "https://sec.wd3.myworkdayjobs.com/pt-BR/Samsung_Careers/job/6555-Excellence-Way-Plano-TX-USA/RAN-System-Performance-Intern_R122138"
-      },
-      {
-        "titulo": "Software Development Engineer - Intern",
-        "local": "645 Clyde Avenue, Mountain View, CA, USA",
-        "link": "https://sec.wd3.myworkdayjobs.com/pt-BR/Samsung_Careers/job/645-Clyde-Avenue-Mountain-View-CA-USA/Software-Development-Engineer---Intern_R122018"
-      },
-      {
-        "titulo": "5G vRAN Automation Intern",
-        "local": "6555 Excellence Way, Plano, TX, USA",
-        "link": "https://sec.wd3.myworkdayjobs.com/pt-BR/Samsung_Careers/job/6555-Excellence-Way-Plano-TX-USA/XMLNAME-5G-vRAN-Automation-Intern_R122025"
-      },
-      {
-        "titulo": "Customer Experience Strategy & Transformation Intern",
-        "local": "6625 Excellence Way, Plano, TX, USA",
-        "link": "https://sec.wd3.myworkdayjobs.com/pt-BR/Samsung_Careers/job/6625-Excellence-Way-Plano-TX-USA/Customer-Experience-Strategy---Transformation-Intern_R121929"
+        "titulo": "2027 SARC/ACL R&D Internship Program – Multiple Engineering Teams",
+        "local": "2 Locais",
+        "link": "https://sec.wd3.myworkdayjobs.com/pt-BR/Samsung_Careers/job/3900-N-Capital-of-Texas-Hwy-Austin-TX-USA/XMLNAME-2027-SARC-ACL-R-D-Internship-Program---Multiple-Engineering-Teams_R122278-1"
       },
       {
         "titulo": "Business Intelligence & Data Analytics Intern",
@@ -89,68 +19,17 @@
         "link": "https://sec.wd3.myworkdayjobs.com/pt-BR/Samsung_Careers/job/6625-Excellence-Way-Plano-TX-USA/Business-Intelligence---Data-Analytics-Intern_R121949"
       },
       {
-        "titulo": "eCom Fulfillment Final Mile Intern",
-        "local": "6625 Excellence Way, Plano, TX, USA",
-        "link": "https://sec.wd3.myworkdayjobs.com/pt-BR/Samsung_Careers/job/6625-Excellence-Way-Plano-TX-USA/eCom-Fulfillment-Final-Mile-Intern_R121972"
-      },
-      {
-        "titulo": "Business Operations & Data Analytics Intern",
-        "local": "6555 Excellence Way, Plano, TX, USA",
-        "link": "https://sec.wd3.myworkdayjobs.com/pt-BR/Samsung_Careers/job/6555-Excellence-Way-Plano-TX-USA/Business-Operations---Data-Analytics-Intern_R122135"
-      },
-      {
-        "titulo": "Samsung Care AI Data Analytic Intern",
-        "local": "6625 Excellence Way, Plano, TX, USA",
-        "link": "https://sec.wd3.myworkdayjobs.com/pt-BR/Samsung_Careers/job/6625-Excellence-Way-Plano-TX-USA/Samsung-Care-AI-Data-Analytic-Intern_R121971-1"
-      },
-      {
-        "titulo": "ePro AI  Business & Data Analyst Intern",
-        "local": "6625 Excellence Way, Plano, TX, USA",
-        "link": "https://sec.wd3.myworkdayjobs.com/pt-BR/Samsung_Careers/job/6625-Excellence-Way-Plano-TX-USA/ePro-Business---Data-Analyst-Intern_R121996"
-      },
-      {
         "titulo": "5G Network Intelligence and Automation Intern",
         "local": "6555 Excellence Way, Plano, TX, USA",
         "link": "https://sec.wd3.myworkdayjobs.com/pt-BR/Samsung_Careers/job/6555-Excellence-Way-Plano-TX-USA/XMLNAME-5G-Network-Intelligence-and-Automation-Intern_R121959"
       },
       {
-        "titulo": "Product Management Tools and Automation Intern",
+        "titulo": "Data Engineer Intern",
         "local": "6555 Excellence Way, Plano, TX, USA",
-        "link": "https://sec.wd3.myworkdayjobs.com/pt-BR/Samsung_Careers/job/6555-Excellence-Way-Plano-TX-USA/Product-Management-Tools-and-Automation-Intern_R122022"
-      },
-      {
-        "titulo": "Summer Intern - DA eCommerce (B2B & Parts Strategy)",
-        "local": "6625 Excellence Way, Plano, TX, USA",
-        "link": "https://sec.wd3.myworkdayjobs.com/pt-BR/Samsung_Careers/job/6625-Excellence-Way-Plano-TX-USA/Summer-Intern---DA-eCommerce--B2B---Parts-Strategy-_R121992"
-      },
-      {
-        "titulo": "2027 Summer Internship",
-        "local": "1530 FM 973 Taylor, TX, USA",
-        "link": "https://sec.wd3.myworkdayjobs.com/pt-BR/Samsung_Careers/job/1530-FM-973-Taylor-TX-USA/XMLNAME-2027-Summer-Internship_R119158"
-      },
-      {
-        "titulo": "Summer Intern - VD eCommerce (Direct Value Proposition & Partnerships)",
-        "local": "6625 Excellence Way, Plano, TX, USA",
-        "link": "https://sec.wd3.myworkdayjobs.com/pt-BR/Samsung_Careers/job/6625-Excellence-Way-Plano-TX-USA/Summer-Intern---VD-eCommerce--Direct-Value-Proposition---Partnerships-_R121994"
-      },
-      {
-        "titulo": "Strategy Intern for National Retail and Strategic Accounts",
-        "local": "6625 Excellence Way, Plano, TX, USA",
-        "link": "https://sec.wd3.myworkdayjobs.com/pt-BR/Samsung_Careers/job/6625-Excellence-Way-Plano-TX-USA/Strategy-Intern-for-National-Retail-and-Strategic-Accounts_R122002"
-      },
-      {
-        "titulo": "2027 SARC/ACL R&D Internship Program – Multiple Engineering Teams",
-        "local": "2 Locais",
-        "link": "https://sec.wd3.myworkdayjobs.com/pt-BR/Samsung_Careers/job/3900-N-Capital-of-Texas-Hwy-Austin-TX-USA/XMLNAME-2027-SARC-ACL-R-D-Internship-Program---Multiple-Engineering-Teams_R122278-1"
+        "link": "https://sec.wd3.myworkdayjobs.com/pt-BR/Samsung_Careers/job/6555-Excellence-Way-Plano-TX-USA/Data-Engineer-Intern_R122374"
       }
     ],
-    "Santander": [
-      {
-        "titulo": "Programa de Estágio Santander - 2026 - Banco de Talentos",
-        "local": "Evergreen",
-        "link": "https://santander.wd3.myworkdayjobs.com/pt-BR/SantanderCareers/job/Evergreen/Programa-de-Estgio-Santander---2026---Banco-de-Talentos_Req1555980"
-      }
-    ],
+    "Santander": [],
     "Nubank": [
       {
         "titulo": "Nu AI Core Summer PhD Research Internship",
