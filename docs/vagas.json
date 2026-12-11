@@ -1,6 +1,6 @@
 {
-  "ultima_atualizacao": "08/12/2026 14:11:19",
-  "total_vagas": 30,
+  "ultima_atualizacao": "11/12/2026 19:18:09",
+  "total_vagas": 32,
   "empresas": {
     "Samsung": [
       {
@@ -17,6 +17,11 @@
         "titulo": "Estágio em Propriedade Intelectual",
         "local": "Parque dos Resedás, Campinas, Brazil",
         "link": "https://sec.wd3.myworkdayjobs.com/pt-BR/Samsung_Careers/job/Parque-dos-Reseds-Campinas-Brazil/Estgio-em-Propriedade-Intelectual_R121910"
+      },
+      {
+        "titulo": "Estágio em AX Innovation",
+        "local": "Parque dos Resedás, Campinas, Brazil",
+        "link": "https://sec.wd3.myworkdayjobs.com/pt-BR/Samsung_Careers/job/Parque-dos-Reseds-Campinas-Brazil/Estgio-em-AX-Innovation_R122532"
       },
       {
         "titulo": "Estágio em Desenvolvimento de Software",
@@ -42,6 +47,11 @@
         "titulo": "Estágio em Gestão de Amostras e Inventário",
         "local": "Parque dos Resedás, Campinas, Brazil",
         "link": "https://sec.wd3.myworkdayjobs.com/pt-BR/Samsung_Careers/job/Parque-dos-Reseds-Campinas-Brazil/Estgio-em-Gesto-de-Amostras-e-Inventrio_R122623"
+      },
+      {
+        "titulo": "Estágio em Ciência de Dados e Sistemas Baseados em Conhecimento",
+        "local": "Parque dos Resedás, Campinas, Brazil",
+        "link": "https://sec.wd3.myworkdayjobs.com/pt-BR/Samsung_Careers/job/Parque-dos-Reseds-Campinas-Brazil/Estgio-em-Cincia-de-Dados-e-Sistemas-Baseados-em-Conhecimento_R121673"
       },
       {
         "titulo": "Estágio em Inteligência de Mercado e Gestão de Projetos de P&D",
@@ -119,14 +129,14 @@
         "link": "https://sec.wd3.myworkdayjobs.com/pt-BR/Samsung_Careers/job/6555-Excellence-Way-Plano-TX-USA/Product-Management-Tools-and-Automation-Intern_R122022"
       },
       {
-        "titulo": "Summer Intern - DA eCommerce (B2B & Parts Strategy)",
-        "local": "6625 Excellence Way, Plano, TX, USA",
-        "link": "https://sec.wd3.myworkdayjobs.com/pt-BR/Samsung_Careers/job/6625-Excellence-Way-Plano-TX-USA/Summer-Intern---DA-eCommerce--B2B---Parts-Strategy-_R121992"
-      },
-      {
         "titulo": "2027 Summer Internship",
         "local": "1530 FM 973 Taylor, TX, USA",
         "link": "https://sec.wd3.myworkdayjobs.com/pt-BR/Samsung_Careers/job/1530-FM-973-Taylor-TX-USA/XMLNAME-2027-Summer-Internship_R119158"
+      },
+      {
+        "titulo": "Summer Intern - DA eCommerce (B2B & Parts Strategy)",
+        "local": "6625 Excellence Way, Plano, TX, USA",
+        "link": "https://sec.wd3.myworkdayjobs.com/pt-BR/Samsung_Careers/job/6625-Excellence-Way-Plano-TX-USA/Summer-Intern---DA-eCommerce--B2B---Parts-Strategy-_R121992"
       },
       {
         "titulo": "Summer Intern - VD eCommerce (Direct Value Proposition & Partnerships)",
