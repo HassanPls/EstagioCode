@@ -1,15 +1,9 @@
 {
-  "ultima_atualizacao": "29/12/2026 10:43:27",
-  "total_vagas": 2,
+  "ultima_atualizacao": "30/12/2026 10:31:04",
+  "total_vagas": 1,
   "empresas": {
     "Samsung": [],
-    "Santander": [
-      {
-        "titulo": "Programa de Estágio Santander - 2026 - Banco de Talentos",
-        "local": "Evergreen",
-        "link": "https://santander.wd3.myworkdayjobs.com/pt-BR/SantanderCareers/job/Evergreen/Programa-de-Estgio-Santander---2026---Banco-de-Talentos_Req1555980"
-      }
-    ],
+    "Santander": [],
     "Nubank": [
       {
         "titulo": "Nu AI Core Summer PhD Research Internship",

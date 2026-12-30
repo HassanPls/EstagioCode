@@ -4,9 +4,9 @@ Este documento é gerado e atualizado de forma automatizada pelo pipeline de int
 
 ---
 
-**Última Atualização:** 29/12/2026 10:43:27 (Horário Local)
+**Última Atualização:** 30/12/2026 10:31:04 (Horário Local)
 
-**Total de vagas encontradas:** 2
+**Total de vagas encontradas:** 1
 
 ---
 
@@ -16,9 +16,7 @@ Este documento é gerado e atualizado de forma automatizada pelo pipeline de int
 ------------------------------
 
 ## SANTANDER
-* **Cargo:** Programa de Estágio Santander - 2026 - Banco de Talentos
-  * Local: Evergreen
-  * Link: [Inscrição Direta](https://santander.wd3.myworkdayjobs.com/pt-BR/SantanderCareers/job/Evergreen/Programa-de-Estgio-Santander---2026---Banco-de-Talentos_Req1555980)
+*Nenhuma vaga compatível localizada nos filtros atuais.*
 
 ------------------------------
 
